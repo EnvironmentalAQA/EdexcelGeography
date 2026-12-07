@@ -43,7 +43,7 @@ MARK = {"aqa": re.compile(r"[\[(](\d{1,2})\s*marks?[\])]", re.I),
 TOTAL = {"aqa": None,
          "ocr": re.compile(r"\[\s*Total\s*:?\s*(\d{1,3})\s*\]", re.I),
          "edexcel": re.compile(r"\(\s*Total\s*(?:for\s+question\s+\d+\s*(?:is|=)\s*)?(\d{1,3})\s*marks?\s*\)", re.I)}[LAYOUT]
-LABEL = re.compile(r"^(\d{1,2})(\s*\.)?(?:\s*\(\s*([a-z])\s*\))?(?:\s*\(\s*([ivx]+)\s*\))?(?:\s+(.*))?$")
+LABEL = re.compile((r"^(?:Question\s+)?" if getattr(_LS, "QWORD", False) else r"^") + r"(\d{1,2})(\s*\.)?(?:\s*\(\s*([a-z])\s*\))?(?:\s*\(\s*([ivx]+)\s*\))?(?:\s+(.*))?$")
 PART = re.compile(r"^\(\s*([a-z])\s*\)(?:\s*\(\s*([ivx]+)\s*\))?(?:\s+(.*))?$")
 END = re.compile(r"END OF (THE )?(QUESTIONS|QUESTION PAPER|PAPER|EXAMINATION)|TOTAL FOR PAPER|^Acknowledgement|Copyright Acknowledgements|^ADDITIONAL (ANSWER |PAGE)", re.I)
 NOISE = re.compile(r"physicsandmathstutor|^pmt$|Turn over|^©|Do not write|outside the|^box$|^the box will|^not be scanned|^for marking|^Areas outside|leave\s*blank|^\*|" + (r"^\(\d{1,2}\)$|" if LAYOUT != "edexcel" else "") + r"^WMP|^PMT|^Page \d|^\d{6,}|"
