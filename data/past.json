@@ -243,11 +243,252 @@
  },
  {
   "paper": "01",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "EDX-9GE0-01-QP-JUN19.pdf",
+  "ms": "EDX-9GE0-01-MS-JUN19.pdf",
+  "er": "EDX-9GE0-01-ER-JUN19.pdf",
+  "total": 145,
+  "items": [
+   {
+    "id": "01-JUN19-01",
+    "q": 1,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Study Figure 1 in the Resource Booklet. This is part of an investigation into the spatial impacts of tsunami events."
+     },
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Calculate the mean number of deaths recorded. Mean ="
+     },
+     {
+      "part": "a(ii)",
+      "marks": 1,
+      "text": "Calculate the median number of deaths recorded. Median ="
+     },
+     {
+      "part": "a(iii)",
+      "marks": 2,
+      "text": "Calculate the interquartile range for the number of deaths recorded. You must show your working. Interquartile range ="
+     },
+     {
+      "part": "b",
+      "marks": 12,
+      "text": "Assess the reasons why managing the impacts of tectonic hazards varies in its effectiveness. Answer ONE question in this section – EITHER Question 2 OR Question 3. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer Question 2 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "booklet_pages": [
+     26
+    ],
+    "img": "01-JUN19-01.png",
+    "size": [
+     811,
+     1934
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN19-01-ms.png",
+    "ms_size": [
+     703,
+     2927
+    ]
+   },
+   {
+    "id": "01-JUN19-02",
+    "q": 2,
+    "marks": 40,
+    "essay": false,
+    "stem": "Study Figure 2a in the Resource Booklet.",
+    "section": "B Answer ONE question in this section – EITHER Question 2 OR Question 3.",
+    "option": "Glaciated Landscapes and Change",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Explain the contribution of glacial erosional processes to the development of this landscape. Study Figure 2b in the Resource Booklet."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain the contribution of glacial deposition to the development of this landscape."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain why a range of approaches is needed to manage glaciated landscapes."
+     },
+     {
+      "part": "d",
+      "marks": 20,
+      "text": "Evaluate the view that the rate of glacier movement is mainly determined by variations in the mass balance of a glacier. Do not answer Question 3 if you have answered Question 2. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer Question 3 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "booklet_pages": [
+     27,
+     28
+    ],
+    "img": "01-JUN19-02.png",
+    "size": [
+     811,
+     2223
+    ],
+    "ms_page": 8,
+    "ms_img": "01-JUN19-02-ms.png",
+    "ms_size": [
+     703,
+     7578
+    ]
+   },
+   {
+    "id": "01-JUN19-03",
+    "q": 3,
+    "marks": 40,
+    "essay": false,
+    "stem": "Study Figure 3a in the Resource Booklet.",
+    "section": "B Answer ONE question in this section – EITHER Question 2 OR Question 3.",
+    "option": "Coastal Landscapes and Change",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Explain the contribution of marine erosional processes to the development of this landscape. Study Figure 3b in the Resource Booklet."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain the contribution of coastal deposition to the development of this landscape."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain why a range of approaches is needed to manage coastal landscapes."
+     },
+     {
+      "part": "d",
+      "marks": 20,
+      "text": "Evaluate the view that coastal flood risks are increasing mainly because of rising sea levels. Answer ALL questions in this section. Write your answers in the spaces provided. You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "booklet_pages": [
+     29
+    ],
+    "img": "01-JUN19-03.png",
+    "size": [
+     811,
+     1886
+    ],
+    "ms_page": 17,
+    "ms_img": "01-JUN19-03-ms.png",
+    "ms_size": [
+     703,
+     7773
+    ]
+   },
+   {
+    "id": "01-JUN19-04",
+    "q": 4,
+    "marks": 49,
+    "essay": false,
+    "stem": "",
+    "section": "C",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Study Figure 4a in the Resource Booklet. Explain one impact of the changes in biofuel production in Brazil on the carbon cycle."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain why the level of economic development affects the energy mix of countries."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain why there are uncertainties about future levels of carbon release from peatlands and permafrost."
+     },
+     {
+      "part": "d",
+      "marks": 12,
+      "text": "Study Figure 4b in the Resource Booklet. Assess the role of physical factors in influencing the pattern of future water stress."
+     },
+     {
+      "part": "e",
+      "marks": 20,
+      "text": "Evaluate the view that large-scale water management projects often create more problems than they solve for people and the environment."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "booklet_pages": [
+     30,
+     31
+    ],
+    "img": "01-JUN19-04.png",
+    "size": [
+     811,
+     2223
+    ],
+    "ms_page": 26,
+    "ms_img": "01-JUN19-04-ms.png",
+    "ms_size": [
+     703,
+     2806
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
   "series": "OCT20",
   "label": "October 2020",
   "qp": "EDX-9GE0-01-QP-OCT20.pdf",
   "ms": "EDX-9GE0-01-MS-OCT20.pdf",
-  "er": null,
+  "er": "EDX-9GE0-01-ER-OCT20.pdf",
   "total": 145,
   "items": [
    {
@@ -474,6 +715,243 @@
     "ms_size": [
      703,
      2691
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
+  "series": "OCT21",
+  "label": "October 2021",
+  "qp": "EDX-9GE0-01-QP-OCT21.pdf",
+  "ms": "EDX-9GE0-01-MS-OCT21.pdf",
+  "er": "EDX-9GE0-01-ER-OCT21.pdf",
+  "total": 145,
+  "items": [
+   {
+    "id": "01-OCT21-01",
+    "q": 1,
+    "marks": 16,
+    "essay": false,
+    "stem": "Study Figure 1a and Figure 1b which show the magnitude and duration of eight selected earthquakes. Earthquake magnitude Duration Earthquake Moment Magnitude Scale (MMS) in seconds A 6.9 120 B 5.4 1 C 9.0 D 6.8 6.8 E 6.9 280 F 7.3 24 G 6.4 5.9 H 7.0 7.8 Figure 1a 1000 E C 100 A 10 H Duration D in seconds G 1 B 0.1 5.0 6.0 7.0 8.0 9.0 Magnitude in MMS Figure 1b",
+    "section": "A Tectonic Processes and Hazards",
+    "option": "Tectonic Processes and Hazards",
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Using Figure 1b complete Figure 1a by stating the duration of earthquake C."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 2,
+      "text": "Complete Figure 1b by plotting earthquake F using the data from Figure 1a."
+     },
+     {
+      "part": "a(iii)",
+      "marks": 1,
+      "text": "Draw a regression (best-fit) line on Figure 1b to show the relationship between earthquake magnitude and duration."
+     },
+     {
+      "part": "b",
+      "marks": 12,
+      "text": "Assess the view that the social and economic impacts of earthquakes are mainly the result of their magnitude. Answer ONE question – EITHER Question 2 OR Question 3. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer Question 2 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "img": "01-OCT21-01.png",
+    "size": [
+     774,
+     1933
+    ],
+    "ms_page": 4,
+    "ms_img": "01-OCT21-01-ms.png",
+    "ms_size": [
+     703,
+     3031
+    ]
+   },
+   {
+    "id": "01-OCT21-02",
+    "q": 2,
+    "marks": 40,
+    "essay": false,
+    "stem": "Study Figure 2a in the Resource Booklet.",
+    "section": "B Landscape Systems, Processes and Change",
+    "option": "Glaciated Landscapes and Change",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Explain how changes in the mass balance of the glacier will affect the hydrological cycle. Study Figure 2b in the Resource Booklet."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain the differences in the characteristics of the deposits at locations A and B."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain the importance of ice temperature in understanding the rate of glacial movement."
+     },
+     {
+      "part": "d",
+      "marks": 20,
+      "text": "Evaluate the view that glaciated and periglaciated landscapes have a greater value globally than locally. Do not answer Question 3 if you have answered Question 2. If you answer Question 3 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "booklet_pages": [
+     30,
+     31
+    ],
+    "img": "01-OCT21-02.png",
+    "size": [
+     811,
+     2228
+    ],
+    "ms_page": 8,
+    "ms_img": "01-OCT21-02-ms.png",
+    "ms_size": [
+     703,
+     6147
+    ]
+   },
+   {
+    "id": "01-OCT21-03",
+    "q": 3,
+    "marks": 40,
+    "essay": false,
+    "stem": "Study Figure 3a in the Resource Booklet.",
+    "section": "B Landscape Systems, Processes and Change",
+    "option": "Coastal Landscapes and Change",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Explain how changes in sea level have produced different coastlines. Study Figure 3b in the Resource Booklet."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain the differences in the characteristics of beaches over time, such as between summer and winter."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain the importance of vegetation in stabilising coastal landscapes."
+     },
+     {
+      "part": "d",
+      "marks": 20,
+      "text": "Evaluate the view that coastal management policies are mainly based on economic judgements. Answer ALL questions. Write your answers in the spaces provided. You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "booklet_pages": [
+     32,
+     33
+    ],
+    "img": "01-OCT21-03.png",
+    "size": [
+     811,
+     2268
+    ],
+    "ms_page": 17,
+    "ms_img": "01-OCT21-03-ms.png",
+    "ms_size": [
+     703,
+     6882
+    ]
+   },
+   {
+    "id": "01-OCT21-04",
+    "q": 4,
+    "marks": 49,
+    "essay": false,
+    "stem": "",
+    "section": "C Physical Systems and Sustainability",
+    "option": "Physical Systems and Sustainability",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Study Figure 4a in the Resource Booklet. Explain one possible consequence of the changes in unconventional oil production."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain the geological processes that influence the levels of carbon in the atmosphere."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain why changes in ocean health may threaten people’s well-being."
+     },
+     {
+      "part": "d",
+      "marks": 12,
+      "text": "Assess the impacts of climate change on the flows (processes) in the hydrological cycle."
+     },
+     {
+      "part": "e",
+      "marks": 20,
+      "text": "Evaluate the view that most trans-boundary water conflicts are impossible to solve."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "booklet_pages": [
+     34
+    ],
+    "img": "01-OCT21-04.png",
+    "size": [
+     811,
+     1322
+    ],
+    "ms_page": 27,
+    "ms_img": "01-OCT21-04-ms.png",
+    "ms_size": [
+     703,
+     2573
     ]
    }
   ]
@@ -2432,6 +2910,340 @@
     "ms_size": [
      703,
      3054
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "OCT21",
+  "label": "October 2021",
+  "qp": "EDX-9GE0-02-QP-OCT21.pdf",
+  "ms": "EDX-9GE0-02-MS-OCT21.pdf",
+  "er": "EDX-9GE0-02-ER-OCT21.pdf",
+  "total": 178,
+  "items": [
+   {
+    "id": "02-OCT21-01",
+    "q": 1,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A Globalisation / Superpowers",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Explain one reason why free trade policies are promoted by international economic organisations."
+     },
+     {
+      "part": "b",
+      "marks": 12,
+      "text": "Assess the extent to which global shift has caused more social costs than social benefits."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "02-OCT21-01.png",
+    "size": [
+     774,
+     349
+    ],
+    "ms_page": 4,
+    "ms_img": "02-OCT21-01-ms.png",
+    "ms_size": [
+     703,
+     2572
+    ]
+   },
+   {
+    "id": "02-OCT21-02",
+    "q": 2,
+    "marks": 16,
+    "essay": false,
+    "stem": "Study Figure 1 below. Spending (US$ billion) Country 2000 2017 Brazil 11 29 China 23 205 India 14 64 Japan 46 45 Russia 9 66 UK 35 47 USA 301 615 Total military spending 439 1071 Figure 1",
+    "section": "A Globalisation / Superpowers",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 2,
+      "text": "Calculate the percentage (%) increase in military spending for the USA between 2000 and 2017. Give your answer to one decimal place. You must show your working. %"
+     },
+     {
+      "part": "a(ii)",
+      "marks": 1,
+      "text": "Calculate the ratio of USA to China’s military spending in 2017."
+     },
+     {
+      "part": "a(iii)",
+      "marks": 1,
+      "text": "Identify the country that had the fastest rate of growth in military spending between 2000 and 2017."
+     },
+     {
+      "part": "a(iv)",
+      "marks": 12,
+      "text": "Assess the view that hard power is essential in achieving superpower status. Answer ONE question in this section – either Question 3 OR Question 4. If you answer Question 3 put a cross in the box . Regenerating Places. You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "02-OCT21-02.png",
+    "size": [
+     774,
+     1433
+    ],
+    "ms_page": 8,
+    "ms_img": "02-OCT21-02-ms.png",
+    "ms_size": [
+     703,
+     2570
+    ]
+   },
+   {
+    "id": "02-OCT21-03",
+    "q": 3,
+    "marks": 35,
+    "essay": false,
+    "stem": "",
+    "section": "B Shaping Places",
+    "option": "Shaping Places",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Study Figure 2 in the Resource Booklet."
+     },
+     {
+      "part": "a(i)",
+      "marks": 3,
+      "text": "Suggest one reason average wages per week differ between urban places."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 6,
+      "text": "Study Figure 2 in the Resource Booklet. Suggest why urban places in less successful regions may suffer from a spiral of decline."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "You have studied your local place and a contrasting place. Explain the changes in the demographic characteristics of one of these places. Location of your chosen place:"
+     },
+     {
+      "part": "c",
+      "marks": 20,
+      "text": "Evaluate the reasons why regeneration strategies are often controversial. Do not answer Question 4 if you have answered Question 3 If you answer Question 4 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "booklet_pages": [
+     42
+    ],
+    "img": "02-OCT21-03.png",
+    "size": [
+     811,
+     1640
+    ],
+    "ms_page": 11,
+    "ms_img": "02-OCT21-03-ms.png",
+    "ms_size": [
+     703,
+     4602
+    ]
+   },
+   {
+    "id": "02-OCT21-04",
+    "q": 4,
+    "marks": 35,
+    "essay": false,
+    "stem": "",
+    "section": "B Shaping Places",
+    "option": "Diverse Places",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Study Figure 3 in the Resource Booklet."
+     },
+     {
+      "part": "a(i)",
+      "marks": 3,
+      "text": "Suggest one reason the percentage of foreign-born people differs between urban places."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 6,
+      "text": "Study Figure 3 in the Resource Booklet. Suggest why urban places have different population growth rates."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "You have studied your local place and a contrasting place. Explain the changes in the cultural characteristics of one of these places. Location of your chosen place:"
+     },
+     {
+      "part": "c",
+      "marks": 20,
+      "text": "Evaluate the reasons why changes in land use in diverse places are often controversial. Answer ONE question in this section – either Question 5 OR Question 6. If you answer Question 5 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "booklet_pages": [
+     43
+    ],
+    "img": "02-OCT21-04.png",
+    "size": [
+     811,
+     1802
+    ],
+    "ms_page": 16,
+    "ms_img": "02-OCT21-04-ms.png",
+    "ms_size": [
+     703,
+     4312
+    ]
+   },
+   {
+    "id": "02-OCT21-05",
+    "q": 5,
+    "marks": 38,
+    "essay": false,
+    "stem": "",
+    "section": "C Global Development and Connections",
+    "option": "Health, Human rights and Intervention",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Explain one reason why life expectancy varies within a country."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Study Figure 4 in the Resource Booklet. Suggest why some developing and emerging countries have had more success in reducing poverty than others."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain why economic development may have negative impacts on minority groups and the environments where they live."
+     },
+     {
+      "part": "d",
+      "marks": 20,
+      "text": "Evaluate the view that global differences in human rights inevitably result in geopolitical interventions. Do not answer Question 6 if you have answered Question 5. If you answer Question 6 put a cross in the box . You must use the Resource Booklet provided."
+     }
+    ],
+    "page": 23,
+    "pages": [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "booklet_pages": [
+     44
+    ],
+    "img": "02-OCT21-05.png",
+    "size": [
+     811,
+     1657
+    ],
+    "ms_page": 22,
+    "ms_img": "02-OCT21-05-ms.png",
+    "ms_size": [
+     703,
+     4288
+    ]
+   },
+   {
+    "id": "02-OCT21-06",
+    "q": 6,
+    "marks": 38,
+    "essay": false,
+    "stem": "",
+    "section": "C Global Development and Connections",
+    "option": "Migration, Identity and Sovereignty",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Explain one reason why many national borders are contested."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Study Figure 5 in the Resource Booklet. Explain why many governments have mixed attitudes to the emergence of tax-havens."
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Explain why globalisation may cause political tensions within nations."
+     },
+     {
+      "part": "d",
+      "marks": 20,
+      "text": "Evaluate the view that increased globalisation inevitably results in international migration."
+     }
+    ],
+    "page": 31,
+    "pages": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "booklet_pages": [
+     45
+    ],
+    "img": "02-OCT21-06.png",
+    "size": [
+     811,
+     1422
+    ],
+    "ms_page": 27,
+    "ms_img": "02-OCT21-06-ms.png",
+    "ms_size": [
+     703,
+     3149
     ]
    }
   ]
@@ -4562,7 +5374,7 @@
   "label": "October 2021",
   "qp": "EDX-9GE0-03-QP-OCT21.pdf",
   "ms": "EDX-9GE0-03-MS-OCT21.pdf",
-  "er": null,
+  "er": "EDX-9GE0-03-ER-OCT21.pdf",
   "total": 70,
   "items": [
    {
@@ -5430,8 +6242,8 @@
     ],
     "img": "03-JUN24-03.png",
     "size": [
-     896,
-     1488
+     811,
+     1445
     ],
     "ms_page": 7,
     "ms_img": "03-JUN24-03-ms.png",
@@ -5465,8 +6277,8 @@
     ],
     "img": "03-JUN24-04.png",
     "size": [
-     896,
-     1398
+     811,
+     1356
     ],
     "ms_page": 9,
     "ms_img": "03-JUN24-04-ms.png",
@@ -5513,8 +6325,8 @@
     ],
     "img": "03-JUN24-05.png",
     "size": [
-     896,
-     11803
+     811,
+     11337
     ],
     "ms_page": 11,
     "ms_img": "03-JUN24-05-ms.png",
@@ -5561,8 +6373,8 @@
     ],
     "img": "03-JUN24-06.png",
     "size": [
-     896,
-     11657
+     811,
+     11191
     ],
     "ms_page": 16,
     "ms_img": "03-JUN24-06-ms.png",

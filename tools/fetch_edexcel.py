@@ -27,10 +27,10 @@ FILES = """
 9ge0-03-pef-20230817 9ge0-02-pef-20230817 9ge0-01-pef-20230817
 9ge0-03-que-20220618 9ge0-02-que-20220609 9ge0-01-que-20220528 9ge0-03-rms-20220818 9ge0-02-rms-20220818 9ge0-01-rms-20220818
 9ge0-03-pef-20220818 9ge0-02-pef-20220818 9ge0-01-pef-20220818
-9GE0_03_que_20211020 9GE0_02_que_20211013 9ge0-01-que-20211122 9GE0_03_rms_20211216 9GE0_02_rms_20211216 9GE0_01_rms_20211216
-9GE0_03_pef_20211216 9GE0_02_pef_20211216 9GE0_01_pef_20211216
+9GE0_03_que_20211020 9ge0-02-que-20211013 9ge0-01-que-20211122 9GE0_03_rms_20211216 9ge0-02-rms-20211216 9GE0_01_rms_20211216
+9ge0-03-pef-20211216 9GE0_02_pef_20211216 9GE0_01_pef_20211216
 9GE0_03_que_20201021 9GE0_02_que_20201014 9GE0_01_que_20201007 9GE0_03_msc_20201217 9GE0_02_msc_20201217 9GE0_01_msc_20201217
-9GE0_03_pef_20201217 9GE0_02_pef_20201217 9GE0_01_pef_20201217
+9GE0_03_pef_20201217 9GE0_02_pef_20201217 9ge0-01-pef-20201217
 9GE0_03_que_20190614 9GE0_02_que_20190607 combined-qp-rb9GE01-1906 9GE0_03_rms_20190815 9GE0_02_rms_20190815 9GE0_01_rms_20190815
 9GE0_03_pef_20190815 9GE0_02_pef_20190815 9ge0-01-pef-20190815
 9GE0_03_que_20180615 9GE0_02_que_20180609 9GE0_01_que_20180606 9GE0_03_rms_20180815 9GE0_01_rms_20180815 9GE0_02_msc_20180815
@@ -70,6 +70,16 @@ def main():
         except Exception as e:
             print("  ! failed:", r["name"], e)
             continue
+        if not data.startswith(b"%PDF") and "_" in r["url"].rsplit("/", 1)[1]:
+            # Pearson serves some files only under the lower-case, hyphenated name (9ge0-02-que-20211013.pdf)
+            alt = r["url"].rsplit("/", 1)
+            alt = alt[0] + "/" + alt[1].lower().replace("_", "-")
+            try:
+                data = get(alt)
+                if data.startswith(b"%PDF"):
+                    r["url"] = alt
+            except Exception:
+                pass
         if not data.startswith(b"%PDF"):
             print("  ! not a PDF:", r["name"])
             continue
