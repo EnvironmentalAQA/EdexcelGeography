@@ -164,7 +164,7 @@ NOTES = [
         ("Impacts", [
             "Superpowers shape the global economy through <b>TNCs</b>, control of <b>IGOs</b> (WTO, IMF, World Bank – weighted voting), and the US dollar as the reserve currency.",
             "Military alliances: <b>NATO</b> and the UN Security Council's permanent five (P5) with vetoes.",
-            "Environmental impact: superpowers and emerging powers are the largest emitters (China ~30% of CO_2, USA ~14%); their decisions shape climate agreements.",
+            "Environmental impact: superpowers and emerging powers are the largest emitters (China ~30% of CO₂, USA ~14%); their decisions shape climate agreements.",
             "Geopolitical intervention: military (Iraq 2003, Afghanistan 2001), indirect (arms, aid, sanctions), and cultural influence.",
         ]),
         (W, [

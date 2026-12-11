@@ -51,7 +51,7 @@ NOTES = [
         "Judgement: success depends on wealth, governance and scale; combined approaches work best.",
     ]),
     P("carbon-cycle", "Explain how the carbon cycle maintains planetary health (8)", [
-        "Balance of fluxes keeps atmospheric CO_2 stable, regulating temperature via the natural greenhouse effect.",
+        "Balance of fluxes keeps atmospheric CO₂ stable, regulating temperature via the natural greenhouse effect.",
         "Ocean and land sinks absorb about half of human emissions.",
         "Soil carbon supports fertile soils and food production.",
         "Ocean pH remains stable when fluxes are balanced; acidification harms marine ecosystems.",

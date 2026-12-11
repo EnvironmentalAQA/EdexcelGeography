@@ -113,7 +113,7 @@ NOTES = [
     Note("skills", [
         ("Statistics and fieldwork", [
             "Central tendency: <b>mean</b>, <b>median</b>, <b>mode</b>. Dispersion: <b>range</b>, <b>interquartile range</b> (Q3 – Q1), <b>standard deviation</b>. Start any data analysis with central tendency.",
-            "<b>Spearman's rank</b>: tests correlation between two variables; r_s = 1 – 6Σd^2 ÷ (n^3 – n); compare with the critical value at 0.05.",
+            "<b>Spearman's rank</b>: tests correlation between two variables; r_s = 1 – 6Σd² ÷ (n³ – n); compare with the critical value at 0.05.",
             "<b>Chi-squared</b>: compares observed with expected frequencies. <b>Mann-Whitney U</b> or t-test: compare two samples.",
             "Hypotheses and null hypotheses; significance levels; correlation is not causation.",
             "Sampling: random, systematic, stratified; point, line and area sampling. Primary vs secondary data; qualitative vs quantitative.",

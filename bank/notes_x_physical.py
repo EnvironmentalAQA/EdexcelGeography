@@ -245,17 +245,17 @@ NOTES = [
         ]),
         (W, [
             "Evaluate schemes with costs, benefits, sustainability and the players who gain and lose: 'the South–North Transfer supplies Beijing but displaced 330,000 people and reduces flows in the Han river'.",
-            "Use the terms water stress (under 1,700 m^3 per person per year) and water scarcity (under 1,000 m^3).",
+            "Use the terms water stress (under 1,700 m³ per person per year) and water scarcity (under 1,000 m³).",
         ]),
-    ], keys=[("Water stress", "Annual supply below about 1,700 m^3 per person."), ("Economic water scarcity", "Water is available but people cannot afford to access it.")],
+    ], keys=[("Water stress", "Annual supply below about 1,700 m³ per person."), ("Economic water scarcity", "Water is available but people cannot afford to access it.")],
        mistakes=["Treating all water insecurity as physical scarcity.", "Describing schemes without judging their sustainability."]),
 
     Note("carbon-cycle", [
         ("Stores and fluxes", [
-            "Largest store is <b>geological</b> (sedimentary rocks, fossil fuels); then <b>oceans</b> (dissolved CO_2, mostly deep water), <b>terrestrial</b> (soils, vegetation, peat) and the <b>atmosphere</b>.",
+            "Largest store is <b>geological</b> (sedimentary rocks, fossil fuels); then <b>oceans</b> (dissolved CO₂, mostly deep water), <b>terrestrial</b> (soils, vegetation, peat) and the <b>atmosphere</b>.",
             "<b>Slow carbon cycle</b>: geological processes over millions of years – <b>chemical weathering</b> (carbonation), <b>volcanic outgassing</b>, subduction, sedimentation of shells into limestone.",
             "<b>Fast carbon cycle</b>: photosynthesis, respiration, decomposition, combustion.",
-            "Ocean pumps: the <b>biological pump</b> (phytoplankton photosynthesise, carbon sinks as dead organisms and faeces), the <b>carbonate pump</b> (shells of CaCO_3), the <b>physical (solubility) pump</b> (cold, dense water absorbs CO_2 and sinks at high latitudes – thermohaline circulation).",
+            "Ocean pumps: the <b>biological pump</b> (phytoplankton photosynthesise, carbon sinks as dead organisms and faeces), the <b>carbonate pump</b> (shells of CaCO₃), the <b>physical (solubility) pump</b> (cold, dense water absorbs CO₂ and sinks at high latitudes – thermohaline circulation).",
             "The natural <b>greenhouse effect</b> keeps Earth about 33 °C warmer; human emissions enhance it.",
         ]),
         (W, [
@@ -264,7 +264,7 @@ NOTES = [
             "Explain feedback loops with albedo and permafrost (positive feedback), and their effects on ice volume.",
         ]),
     ], keys=[("Carbon flux", "Movement of carbon between stores, usually in gigatonnes per year."), ("Biological pump", "Transfer of carbon to the deep ocean by marine organisms."),
-             ("Outgassing", "Release of CO_2 from volcanoes and vents.")],
+             ("Outgassing", "Release of CO₂ from volcanoes and vents.")],
        mistakes=["Treating biofuels as automatically carbon neutral.", "Writing biological processes when the question asks about geological processes."]),
 
     Note("energy-security", [
