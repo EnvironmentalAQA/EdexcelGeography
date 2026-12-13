@@ -9,9 +9,8 @@ from .pdf import split_ms, mark_label, graded
 
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
 DG = {1: "grade E–D", 2: "grade C", 3: "grade B", 4: "grade A", 5: "grade A*"}
-LOGO = ('<svg viewBox="0 0 32 32" fill="none" stroke="#7fd1ff" stroke-width="1.8"><ellipse cx="16" cy="16" rx="13" ry="5"/>'
-        '<ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(120 16 16)"/>'
-        '<circle cx="16" cy="16" r="2.4" fill="#fff" stroke="none"/></svg>')
+FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%235b7f2a%22/%3E%3Cg transform=%22translate(4 4)%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%229.2%22/%3E%3Cpath d=%22M2.8 12h18.4M4 7.5h16M4 16.5h16%22/%3E%3Cpath d=%22M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.6-3.9-9.2S9.4 5.4 12 2.8z%22/%3E%3C/g%3E%3C/svg%3E">'
+LOGO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M4 7.5h16M4 16.5h16"/><path d="M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.6-3.9-9.2S9.4 5.4 12 2.8z"/></svg>'  # subject icon, shared with the Stanley Studying Section hub
 SERIES_ORDER = ["JUN25", "JUN24", "JUN23", "JUN22", "OCT21", "OCT20", "JUN19", "JUN18"]
 PAPER_NAME = {"01": "9GE0/01 Paper 1", "02": "9GE0/02 Paper 2", "03": "9GE0/03 Paper 3"}
 KATEX = ('<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">'
@@ -48,7 +47,7 @@ def page(title, body, depth=0, active="", hero="", extra_head=""):
            ("builder.html", "Build a paper", "builder"), ("technique.html", "Exam technique", "technique"),
            ("practice.html", "Quick-fire", "practice"), ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">{FAVICON}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · Edexcel A level Geography</title><link rel="stylesheet" href="{r}style.css">{KATEX}{extra_head}<script src="{r}app.js"></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html">{LOGO}<span>Edexcel Geography · 9GE0</span></a>
 <nav class="main">{links}<button class="tbtn" id="themebtn" title="Light / dark">◐</button></nav></div></header>
