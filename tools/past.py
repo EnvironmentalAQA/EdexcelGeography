@@ -422,6 +422,11 @@ def blank_answer_lines(img, page, clip, zoom):
     return img, left
 
 
+def page_shift(page):
+    """June 2019 and October 2021 papers are printed on a wider sheet with crop marks: the content sits further right."""
+    return max(0, (page.rect.width - 596) / 2)
+
+
 def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5, extra=None, extra_label="", nolines=False):
     """extra: booklet regions shown below the question under a banner (extra_label)."""
     if extra:
@@ -445,7 +450,8 @@ def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5, extra=None, extra_label="", 
     ims = []
     for pn, ys, ye in regs:
         page = doc[pn]
-        clip = pymupdf.Rect(x0, ys, x1, min(ye, page.rect.height))
+        off = page_shift(page) if x1 == X1 else 0
+        clip = pymupdf.Rect(x0 + off, ys, x1 + off, min(ye, page.rect.height))
         pix = page.get_pixmap(clip=clip, matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
         im = Image.open(io.BytesIO(pix.tobytes("png")))
         if nolines:
@@ -493,7 +499,7 @@ def print_regions_qp(doc, regs, ps):
                 if m:
                     w = pymupdf.get_text_length(m.group(0), fontsize=sp["y1"] - sp["y"]) if hasattr(pymupdf, "get_text_length") else 10
                     labels.append((sp["x"], sp["y"], max(8, min(w * 0.9, 16)), sp["y1"] - sp["y"], "ocr", None))
-        out.append(printimg.region(page, PX0, PX1, ys, ye, labels, []))
+        out.append(printimg.region(page, PX0 + page_shift(page), PX1 + page_shift(page), ys, ye, labels, []))
     return out
 
 
@@ -601,6 +607,8 @@ def main():
             bregs = [r for r in booklet.context_for(qtext, qn, bk, exclude=qp_keys) if not any(r[0] == g[0] for g in regs)]
             if paper == "03" and qn == qnums[-1] and bk:    # the synoptic 24-mark evaluation uses the whole Resource Booklet
                 bregs = list(bk["all"])
+            if "Table 1 on Page 4 of the Question Paper" in qtext:      # June 2018: the table printed with Question 2
+                bregs.insert(0, (3, 175, 590))
             if bregs:
                 item["booklet_pages"] = sorted({r[0] + 1 for r in bregs})
             blabel = "From the %s Booklet (printed with the paper)" % ("Source" if BOOKLET_STYLE == "above" else "Resource")
