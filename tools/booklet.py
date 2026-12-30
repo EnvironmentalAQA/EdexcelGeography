@@ -115,7 +115,7 @@ def booklet(doc, after, lines_of, content_bottom, style):
     return {"start": start, "figs": figs, "order": order, "sections": sections, "questions": questions, "all": allr, "style": style}
 
 
-FIGLIST = re.compile(r"\bFigures?\s+((?:\d{1,2}\s*[a-z]?)(?:\s*(?:,|and|&|to)\s*\d{1,2}\s*[a-z]?)*)", re.I)
+FIGLIST = re.compile(r"\bFigures?\s+((?:\d{1,2}\s*[a-z]?\b)(?:\s*(?:,|and|&|to)\s*\d{1,2}\s*[a-z]?\b)*)", re.I)
 SRCLIST = re.compile(r"\bSources?\s+(\d{1,2})\s*(?:\(\s*([a-z])\s*\))?", re.I)
 SECREF = re.compile(r"Section\s+([A-D])\s+(?:of|in)\s+the\s+(?:Resource|Source)s?\s+Booklet", re.I)
 WHOLE = re.compile(r"whole of the (?:Resource|Source)s? Booklet", re.I)
@@ -134,7 +134,7 @@ def context_for(text, qn, bk, exclude=()):
                 want.append(r)
     if bk["style"] == "below":
         for m in FIGLIST.finditer(text):
-            for k in re.findall(r"\d{1,2}\s*[a-z]?", m.group(1)):
+            for k in re.findall(r"\d{1,2}\s*[a-z]?\b", m.group(1)):
                 k = _key(k)
                 if k in exclude:
                     continue
@@ -157,9 +157,8 @@ def context_for(text, qn, bk, exclude=()):
             for kk in bk["order"]:
                 if re.match(str(qn) + r"(?![0-9])", kk):
                     add(figs[kk])
-    if not want:                                                    # "Study the resources in Section B of the Resource Booklet"
-        for m in SECREF.finditer(text):
-            add(bk["sections"].get(m.group(1).upper(), []))
+    for m in SECREF.finditer(text):                                 # "... in Section B of the Resource Booklet"
+        add(bk["sections"].get(m.group(1).upper(), []))
     if WHOLE.search(text):                                          # "You should have read the whole of the Resource Booklet"
         add(bk["all"])
     if not want and re.search(r"(Resource|Source)s? Booklet", text, re.I):
