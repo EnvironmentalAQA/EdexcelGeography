@@ -236,7 +236,7 @@
     "ms_img": "01-JUN18-04-ms.png",
     "ms_size": [
      703,
-     2684
+     7692
     ]
    }
   ]
@@ -477,7 +477,7 @@
     "ms_img": "01-JUN19-04-ms.png",
     "ms_size": [
      703,
-     2806
+     8847
     ]
    }
   ]
@@ -714,7 +714,7 @@
     "ms_img": "01-OCT20-04-ms.png",
     "ms_size": [
      703,
-     2691
+     8858
     ]
    }
   ]
@@ -951,7 +951,7 @@
     "ms_img": "01-OCT21-04-ms.png",
     "ms_size": [
      703,
-     2573
+     7790
     ]
    }
   ]
@@ -1191,7 +1191,7 @@
     "ms_img": "01-JUN22-04-ms.png",
     "ms_size": [
      725,
-     2337
+     8088
     ]
    }
   ]
@@ -1222,7 +1222,7 @@
      {
       "part": "a(ii)",
       "marks": 2,
-      "text": "The formula for Spearman’s rank correlation coefficient value r is given below. s In this data set n = 10. 6 d 2 r 1 s n 3 n Calculate the value of r , to two decimal places, for the data given. s You must show your working. r ="
+      "text": "The formula for Spearman’s rank correlation coefficient value r is given below. s In this data set n = 10. 6 d 2 r O 1 3 s n 3 3 n Calculate the value of r , to two decimal places, for the data given. s You must show your working. r ="
      },
      {
       "part": "a(iii)",
@@ -1432,7 +1432,7 @@
     "ms_img": "01-JUN23-04-ms.png",
     "ms_size": [
      703,
-     2591
+     7414
     ]
    }
   ]
@@ -1672,7 +1672,7 @@
     "ms_img": "01-JUN24-04-ms.png",
     "ms_size": [
      703,
-     2432
+     8773
     ]
    }
   ]
@@ -1713,7 +1713,7 @@
      {
       "part": "a(iii)",
       "marks": 2,
-      "text": "Using the answer to a(ii) and the formula below, calculate the Standard Deviation (SD) for this data. In this data set n = 12. You must show your working. Give your answer to two decimal places. \u001b x \u001a 2 SD i n 1"
+      "text": "Using the answer to a(ii) and the formula below, calculate the Standard Deviation (SD) for this data. In this data set n = 12. You must show your working. Give your answer to two decimal places. q . x 3 û / 2 SD O i n 3 1"
      },
      {
       "part": "b",
@@ -1917,7 +1917,7 @@
     "ms_img": "01-JUN25-04-ms.png",
     "ms_size": [
      703,
-     2303
+     7463
     ]
    }
   ]
@@ -2238,7 +2238,7 @@
     "ms_img": "02-JUN18-06-ms.png",
     "ms_size": [
      703,
-     3668
+     4450
     ]
    }
   ]
@@ -2582,7 +2582,7 @@
     "ms_img": "02-JUN19-06-ms.png",
     "ms_size": [
      703,
-     2525
+     6084
     ]
    }
   ]
@@ -2911,7 +2911,7 @@
     "ms_img": "02-OCT20-06-ms.png",
     "ms_size": [
      703,
-     3054
+     5628
     ]
    }
   ]
@@ -3245,7 +3245,7 @@
     "ms_img": "02-OCT21-06-ms.png",
     "ms_size": [
      703,
-     3149
+     4247
     ]
    }
   ]
@@ -3573,7 +3573,7 @@
     "ms_img": "02-JUN22-06-ms.png",
     "ms_size": [
      703,
-     2951
+     7007
     ]
    }
   ]
@@ -3910,7 +3910,7 @@
     "ms_img": "02-JUN23-06-ms.png",
     "ms_size": [
      703,
-     3066
+     5529
     ]
    }
   ]
@@ -4150,7 +4150,7 @@
      {
       "part": "a(iii)",
       "marks": 2,
-      "text": "Calculate the value of r using the formula below. s \u001b d 2 6 r 1 s 2 n n 1 You must show your working. Give your answer to two decimal places. r = The r value is statistically significant at the 95% level, therefore the null hypothesis s can be rejected, and the alternative hypothesis can be accepted. The alternative hypothesis: there is a statistically significant relationship between health expenditure per capita and life expectancy."
+      "text": "Calculate the value of r using the formula below. s \u001b d 2 6 r O 1 3 s . / n n 2 3 1 You must show your working. Give your answer to two decimal places. r = The r value is statistically significant at the 95% level, therefore the null hypothesis s can be rejected, and the alternative hypothesis can be accepted. The alternative hypothesis: there is a statistically significant relationship between health expenditure per capita and life expectancy."
      },
      {
       "part": "a(iv)",
@@ -4220,7 +4220,7 @@
      {
       "part": "a(iii)",
       "marks": 2,
-      "text": "Calculate the value of r using the formula below. s \u001b d 2 6 r 1 s 2 n n 1 You must show your working. Give your answer to two decimal places. r = The r value is statistically significant at the 95% level, therefore the null s hypothesis can be rejected, and the alternative hypothesis can be accepted. The alternative hypothesis: there is a statistically significant relationship between % foreign born and cultural diversity."
+      "text": "Calculate the value of r using the formula below. s \u001b d 2 6 r O 1 3 s . / n n 2 3 1 You must show your working. Give your answer to two decimal places. r = The r value is statistically significant at the 95% level, therefore the null s hypothesis can be rejected, and the alternative hypothesis can be accepted. The alternative hypothesis: there is a statistically significant relationship between % foreign born and cultural diversity."
      },
      {
       "part": "a(iv)",
@@ -4603,7 +4603,7 @@
     "ms_img": "02-JUN25-06-ms.png",
     "ms_size": [
      703,
-     3087
+     6366
     ]
    }
   ]
@@ -5107,7 +5107,7 @@
     "ms_img": "03-JUN19-06-ms.png",
     "ms_size": [
      725,
-     2849
+     3659
     ]
    }
   ]
@@ -5367,7 +5367,7 @@
     "ms_img": "03-OCT20-06-ms.png",
     "ms_size": [
      703,
-     3431
+     5654
     ]
    }
   ]
@@ -5883,7 +5883,7 @@
     "ms_img": "03-JUN22-06-ms.png",
     "ms_size": [
      725,
-     3369
+     4159
     ]
    }
   ]
@@ -6142,7 +6142,7 @@
     "ms_img": "03-JUN23-06-ms.png",
     "ms_size": [
      703,
-     3045
+     3935
     ]
    }
   ]
@@ -6408,7 +6408,7 @@
     "ms_img": "03-JUN24-06-ms.png",
     "ms_size": [
      703,
-     3051
+     3875
     ]
    }
   ]
@@ -6683,7 +6683,7 @@
     "ms_img": "03-JUN25-06-ms.png",
     "ms_size": [
      703,
-     3316
+     4140
     ]
    }
   ]
