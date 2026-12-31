@@ -84,3 +84,6 @@ EXTRA_KW = {
     "health-development": [(r"development gap|human development|\bhdi\b|poverty|\baid\b", 5)],
     "regen-": [(r"rebrand|regenerat|deprivation|unequal spaces|inequalit", 5)],
 }
+
+# On the current specification, but just under the wording threshold
+KEEP = {"L-6GE01-JUN15-08": "tect-risk", "L-6GE01-JUN16-02": "tect-risk", "L-6GE01-JUN16-03": "energy-security"}      # id -> topic when none is close
