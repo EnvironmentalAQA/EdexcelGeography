@@ -257,8 +257,10 @@ def build():
         allq = []
         for it in rec["items"]:
             picks, pts, share, hit = judge({**it, "unit": unit})
+            if not picks and it["id"] in getattr(LS, "KEEP", ()):
+                picks, pts = [LS.KEEP[it["id"]]], [LS.KEEP[it["id"]]] * len(pts)
             text = re.sub(r"\s+", " ", (it["stem"] + " " + " ".join(sb["text"] for sb in it["subs"]))).strip()
-            keep = bool(picks) and share >= KEEP_SHARE and not hit and it["marks"] > 0 and len(text) > 30
+            keep = bool(picks) and (share >= KEEP_SHARE or it["id"] in getattr(LS, "KEEP", ())) and not hit and it["marks"] > 0 and len(text) > 30
             dropq = it["q"] in getattr(LS, "DROP_Q", {}).get(unit, ())     # e.g. a question on a pre-released issue booklet
             keep = keep and not dropq
             why = ("needs material that is not in the paper (a pre-released issue)" if dropq else "no longer on the specification" if hit else "does not match current topics closely enough" if not keep else "")
