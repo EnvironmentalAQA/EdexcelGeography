@@ -1,4 +1,4 @@
-"""A* deep dives for Edexcel A-level Geography (9GE0): systems diagrams, landform sequences and a 20-mark evaluation."""
+"""A* deep dives for Edexcel A-level Geography (9GE0): systems diagrams, landform sequences and a 12-mark assessment."""
 from _svg import *
 
 # ---------------------------------------------------------------- drainage basin system
@@ -137,11 +137,11 @@ DEEP = [
              ]),
              ("pitfalls", ["Calling the atmosphere the largest store.", "Treating sequestration and storage as the same thing.", "Using figures without units (GtC vs GtC per year)."]),
          ]),
-    dict(topic="tect-management", title="A 20-mark evaluation, annotated",
-         intro="20-mark “Evaluate” questions reward a <b>sustained argument</b>: each paragraph weighs evidence and ends with a judgement that builds to the conclusion.",
+    dict(topic="tect-management", title="A 12-mark assessment, annotated",
+         intro="12-mark “Assess” questions (the longest you get on tectonics) reward a <b>sustained argument</b>: each paragraph weighs evidence and ends with a judgement that builds to the conclusion.",
          blocks=[
              ("flow", ["Hazard (magnitude, type)", "×", "Vulnerability (poverty, governance, preparedness)", "÷", "Capacity to cope", "=", "Risk and impact"]),
-             ("essay", "Evaluate the view that the impacts of tectonic hazards are determined more by governance than by hazard magnitude. [20]", [
+             ("essay", "Assess the extent to which the impacts of tectonic hazards are determined more by governance than by hazard magnitude. [12]", [
                  ("Disaster impact reflects the interaction of a physical hazard with a vulnerable population (the Pressure and Release model). This essay argues that, although magnitude sets the upper limit of possible damage, governance largely decides how much of that potential is realised, especially for loss of life.",
                   "<b>Introduction:</b> defines the key idea, uses a model, and states a clear line of argument immediately."),
                  ("Comparing the Haiti (2010, Mw 7.0) and Chile (2010, Mw 8.8) earthquakes supports the view. Chile's event released hundreds of times more energy, yet killed about 525 people against estimates of 160,000+ in Haiti. Chile enforced building codes and had effective emergency services; Haiti had weak governance, unregulated construction and limited capacity. Governance, not magnitude, explains the difference in deaths.",
@@ -149,10 +149,10 @@ DEEP = [
                  ("However, magnitude and hazard type still matter. The 2011 Tōhoku tsunami overwhelmed sea walls in Japan, one of the best-governed and best-prepared countries, killing about 18,000. Extreme magnitudes can exceed any level of preparedness.",
                   "<b>Counter-argument:</b> a strong case against the view, so the judgement is balanced rather than one-sided."),
                  ("Governance also shapes economic impacts differently. High-income, well-governed countries often have the greatest economic losses in absolute terms (Tōhoku, about $235bn) because of valuable infrastructure, while insurance and reconstruction capacity shorten recovery. So governance reduces deaths more than it reduces economic cost.",
-                  "<b>Nuanced evaluation:</b> distinguishes types of impact (social vs economic), which is what separates Level 4 from Level 3."),
+                  "<b>Nuanced evaluation:</b> distinguishes types of impact (social vs economic), which is what separates Level 3 from Level 2."),
                  ("Overall, governance is the more important factor for human impacts in most events, because it determines vulnerability and capacity to cope; magnitude is decisive only at the extremes, and economic impacts depend partly on wealth. The view is therefore largely, but not entirely, valid.",
                   "<b>Conclusion:</b> a substantiated, qualified judgement that answers the question exactly."),
-             ], "Level 4 (16–20): detailed, accurate knowledge (AO1) applied to produce a full, coherent and well-evidenced argument with a balanced, supported conclusion (AO2)."),
+             ], "Level 3 (9–12): detailed, accurate knowledge (AO1) applied to produce a full, coherent and well-evidenced argument with a balanced, supported conclusion (AO2)."),
              ("pitfalls", ["Describing case studies without using them to answer the question.", "A conclusion that just summarises.", "Imprecise figures (“loads of people died”)."]),
          ]),
 ]

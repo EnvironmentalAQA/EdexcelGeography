@@ -21,7 +21,7 @@ NOTES = [
         "Earthquake hazards: ground shaking, liquefaction (Christchurch 2011 – about 400,000 tonnes of silt), landslides, tsunami.",
         "Volcanic hazards: pyroclastic flows, lahars (Nevado del Ruiz 1985 – over 23,000 deaths in Armero), lava, tephra and gas.",
         "Tsunami: Indian Ocean 2004 (about 230,000 deaths across 14 countries; no warning system); Tōhoku 2011 (about 18,000 deaths; Fukushima nuclear accident).",
-    ], ("Evaluate the view that plate boundary type is the main factor determining the level of tectonic risk (20)", [
+    ], ("Assess the importance of plate boundary type in determining the level of tectonic risk (12)", [
         "Introduce risk and the hazard–vulnerability relationship; set out the judgement.",
         "Plate boundary type: magnitude and hazard type differ – subduction zones produce the largest earthquakes and the most explosive eruptions and tsunami.",
         "Counter-argument: vulnerability – Haiti 2010 (magnitude 7.0, about 160,000–300,000 deaths) versus Chile 2010 (magnitude 8.8, about 500 deaths): governance, building codes and wealth explain the difference.",
@@ -47,7 +47,7 @@ NOTES = [
     ], [
         "Japan: annual Disaster Prevention Day (1 September), strict building codes, smart meters shut off gas.",
         "Indian Ocean Tsunami Warning System established in 2006 after the 2004 disaster.",
-    ], ("Assess the extent to which tectonic hazards can be effectively managed (20)", [
+    ], ("Assess the extent to which tectonic hazards can be effectively managed (12)", [
         "Strengths: early warning, building codes and education reduce deaths (Chile, Japan).",
         "Limitations: magnitude can overwhelm defences (Tōhoku); cost limits adoption in poorer countries.",
         "Development and governance determine success.",
@@ -70,7 +70,7 @@ NOTES = [
         "Threats: climate change and glacial retreat, resource extraction, tourism pressure.",
         "Management: protected areas (Antarctic Treaty 1959), sustainable tourism, climate change mitigation.",
     ], [
-        "Antarctica: Antarctic Treaty bans mining and military activity.",
+        "Antarctica: the Antarctic Treaty (1959) bans military activity and the Madrid Protocol (1991) bans mining.",
         "Alaska: oil extraction (Trans-Alaska Pipeline) and tourism.",
     ], None),
     D("coast-landforms", [

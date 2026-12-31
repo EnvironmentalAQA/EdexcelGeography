@@ -89,7 +89,7 @@ NOTES = [
             "Responses: international cooperation on refugees, climate agreements, peacekeeping; criticism that IGOs are dominated by powerful states.",
         ]),
         (W, [
-            "Explain how a named IGO affects sovereignty: 'the ECHR can overrule UK court decisions, limiting parliamentary sovereignty'.",
+            "Explain how a named IGO affects sovereignty: 'the European Court of Human Rights can rule that UK law breaches the Convention, which limits parliamentary sovereignty in practice'.",
             "Evaluate whether global governance helps or harms different states; reach a judgement.",
         ]),
     ], keys=[("Sovereignty", "Authority of a state to govern itself without outside interference."), ("Failed state", "State that cannot provide security or basic services.")],
@@ -99,16 +99,16 @@ NOTES = [
         ("Paper 3 approach", [
             "Paper 3 gives a <b>resource booklet</b> on an unseen place or issue linked to compulsory topics (tectonics, coasts or glaciation; globalisation; regeneration or diverse places; water; carbon; superpowers; health or migration).",
             "Three synoptic themes run through every answer: <b>players</b> (individuals, groups, organisations: governments, TNCs, NGOs, IGOs, communities), <b>attitudes and actions</b> (how values shape decisions), and <b>futures and uncertainties</b> (scenarios, risks, sustainability).",
-            "Question types: short data questions (calculate, describe), 8-mark 'explain', 18-mark 'evaluate', and a final 24-mark decision question choosing between options.",
+            "Question types: 4-mark questions (explain, calculate, comment on a statistic), 8-mark 'analyse', 18-mark 'evaluate' and a final 24-mark 'evaluate the view' question that draws on the whole booklet.",
         ]),
         (W, [
             "Use the resources constantly: quote figure numbers and data (AO3 rewards interpretation of the resources).",
             "Identify players and their contrasting views – examiners noted few answers explored how views varied across a society.",
-            "In the 24-mark question, choose one option, justify it against criteria (economic, social, environmental, short- and long-term), and explain why the others are weaker. Discuss uncertainties.",
+            "In the 24-mark question, test the view against criteria (economic, social, environmental, short- and long-term), weigh the evidence on each side and reach a clear judgement. Discuss uncertainties.",
             "Bring in your own knowledge from the compulsory topics to support points, but do not let it replace the resources.",
         ]),
     ], keys=[("Players", "People and organisations who influence or are affected by an issue."), ("Futures and uncertainties", "How an issue may develop and how predictable that is.")],
-       mistakes=["Ignoring the resource booklet.", "Sitting on the fence in the decision question.", "Treating a society as one view."]),
+       mistakes=["Ignoring the resource booklet.", "Sitting on the fence in the 24-mark question.", "Treating a society as one view."]),
 
     Note("skills", [
         ("Statistics and fieldwork", [
@@ -120,7 +120,7 @@ NOTES = [
             "Independent Investigation (NEA): 3,000–4,000 words, own question, primary and secondary data, analysis and evaluation.",
         ]),
         (W, [
-            "State the result of a test fully: 'r_s = 0.82 is greater than the critical value (0.56 at 0.05, n = 12), so we reject the null hypothesis: there is a significant positive correlation'.",
+            "State the result of a test fully: 'r_s = 0.82 is greater than the critical value (0.564 at 0.05, n = 10), so we reject the null hypothesis: there is a significant positive correlation'.",
             "Evaluate methods: sample size, timing, accuracy of equipment, bias in questionnaires, representativeness.",
             "Suggest improvements linked to a specific weakness.",
         ]),

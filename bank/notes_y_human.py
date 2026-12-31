@@ -90,7 +90,7 @@ NOTES = [
         "Cultural globalisation: westernisation, loss of local cultures, glocalisation by TNCs.",
     ], [
         "Rana Plaza collapse (Bangladesh 2013): over 1,100 deaths in a garment factory supplying western brands.",
-    ], ("Evaluate the view that globalisation has created more winners than losers (20)", [
+    ], ("Assess the extent to which globalisation has created more winners than losers (12)", [
         "Economic growth and poverty reduction in Asia.",
         "Inequality within countries rising; deindustrialisation.",
         "Environmental and cultural costs.",

@@ -46,18 +46,19 @@ _LV_TEXT = {
 }
 
 
-def lv(marks, kind="discuss"):
-    """Level descriptors for an extended answer: 4 levels when the marks divide by 4 (8, 12, 16, 20), otherwise 3 (6, 10), 2 for 4.  Returns
+_TOP = {(8, 1): (2, 5, 8), (8, 3): (3, 6, 8), (12, 1): (4, 8, 12)}  # top mark of each level in Pearson's 9GE0 mark schemes
+
+
+def lv(marks, kind="discuss", paper=1):
+    """Level descriptors for an extended answer: Pearson's 3 levels for 8 and 12 marks, 4 levels for 20, 3 for 6, 2 for 4.  Returns
     "Level n (a–b): ..." lines, highest first, ending with the 0-mark line."""
-    n = 4 if marks >= 8 and marks % 4 == 0 else 3 if marks >= 6 else 2
-    size = marks // n
+    n = 3 if (marks, paper) in _TOP else 4 if marks >= 8 and marks % 4 == 0 else 3 if marks >= 6 else 2
+    top = _TOP.get((marks, paper)) or [marks - marks // n * (n - 1 - i) for i in range(n)]
     out = []
     for i in range(n):
-        lo, hi = marks - size * (i + 1) + 1, marks - size * i
-        if i == n - 1:
-            lo = 1
+        lo, hi = ([0, *top])[n - 1 - i] + 1, top[n - 1 - i]
         txt = _LV_TEXT[kind][{4: [0, 1, 2, 3], 3: [0, 2, 3], 2: [0, 3]}[n][i]]
-        out.append(f"Level {n - i} ({max(1, lo)}–{hi}): {txt}")
+        out.append(f"Level {n - i} ({lo}–{hi}): {txt}")
     out.append("Note: 0 marks – no relevant content.")
     return out
 

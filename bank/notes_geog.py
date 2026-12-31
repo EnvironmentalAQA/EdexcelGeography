@@ -103,7 +103,7 @@ NOTES = [
 MCQS = [
     M("Q-G-01", "tect-risk", "Which plate boundary type produces the most violent earthquakes and explosive volcanoes?", ["Convergent (subduction)", "Divergent", "Conservative", "Hotspot"], "A", 1, "Subduction zones."),
     M("Q-G-02", "tect-disasters", "In the hazard-risk equation, risk increases with", ["vulnerability", "capacity to cope", "resilience", "distance from the hazard"], "A", 1, "Risk = hazard × vulnerability ÷ capacity."),
-    M("Q-G-03", "tect-management", "Land-use zoning is an example of", ["mitigation of vulnerability", "event modification", "response", "recovery"], "A", 2, "Reduces exposure."),
+    M("Q-G-03", "tect-management", "Banning building in the areas most at risk (land-use zoning) is a strategy to", ["modify the event", "modify the loss", "speed up recovery", "improve prediction"], "A", 2, "The specification groups land-use zoning with hazard-resistant design and engineering defences: it reduces exposure before the hazard strikes. Modifying the loss means aid and insurance."),
     M("Q-G-04", "glac-past-present", "A pingo is a", ["periglacial landform", "glacial erosion landform", "coastal landform", "volcanic landform"], "A", 1, "Ice-cored hill."),
     M("Q-G-05", "glac-processes", "Glacial till is", ["unsorted and angular", "sorted and rounded", "stratified", "deposited by wind"], "A", 1, "Ice deposits."),
     M("Q-G-06", "glac-threats", "Which agreement protects Antarctica?", ["The Antarctic Treaty", "The Kyoto Protocol", "UNCLOS", "Ramsar Convention"], "A", 1, "1959."),
