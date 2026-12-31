@@ -240,7 +240,7 @@ NOTES = [
             "<b>Physical scarcity</b>: demand exceeds supply (arid Middle East). <b>Economic scarcity</b>: water exists but people cannot afford infrastructure (sub-Saharan Africa).",
             "Rising demand from population growth, urbanisation, irrigation and industry; supply reduced by pollution (salinisation, industrial waste) and over-abstraction (aquifers falling in India, the Ogallala aquifer).",
             "Transboundary conflicts: the Nile (Grand Ethiopian Renaissance Dam), Colorado, Tigris–Euphrates, Indus.",
-            "Hard engineering: mega-dams, water transfers (China's South–North Water Transfer), desalination. Sustainable approaches: smart irrigation, rainwater harvesting, recycling, <b>Integrated Drainage Basin Management</b>, water conflicts treaties (Helsinki Rules).",
+            "Hard engineering: mega-dams, water transfers (China's South–North Water Transfer), desalination. Sustainable approaches: smart irrigation, rainwater harvesting, recycling, <b>Integrated Drainage Basin Management</b>, water-sharing agreements (Helsinki Rules).",
             "Water price varies with provision; access to clean water is a human right (UN 2010).",
         ]),
         (W, [

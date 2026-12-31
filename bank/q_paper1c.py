@@ -50,7 +50,7 @@ QUESTIONS = [
     U("SP-20", "super-impacts", 12, "Assess the extent to which superpowers are responsible for global climate change.",
       L(12, "1 Cumulative emissions of the USA and EU", "2 China now the largest annual emitter", "2 Superpowers lead climate diplomacy (Paris)", "2 Other emitters and per capita measures", "2 Judgement"), d=4, title="Superpowers and climate"),
     U("SP-21", "super-impacts", 4, "Explain how superpowers influence global culture.",
-      ["Media and entertainment (Hollywood, K-pop)", "Global brands", "Universities attract students", "Spread of the English language"], d=2, title="Cultural influence"),
+      ["Media and entertainment (Hollywood, streaming services, social media)", "Global brands", "Universities attract students", "Spread of the English language"], d=2, title="Cultural influence"),
     U("D-18", "div-perceptions", 20, "Evaluate the extent to which media representations shape perceptions of urban places.",
       L(20, "1 Media: news, film, social media", "2 Negative stereotypes of inner cities", "2 Lived experience shapes perception more for residents", "2 Age and ethnicity differences",
         "2 Rebranding attempts to change representations", "2 Judgement"), d=5, title="Media and perception"),

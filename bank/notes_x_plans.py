@@ -74,13 +74,13 @@ NOTES = [
         "Links: technology made global production possible; political decisions allowed it.",
         "Judgement on the most important factor.",
     ]),
-    P("glob-impacts", "Evaluate the view that globalisation has increased inequality (20)", [
+    P("glob-impacts", "Assess the extent to which globalisation has increased inequality (12)", [
         "Between countries: global poverty fell sharply; emerging economies grew.",
         "Within countries: rising Gini coefficients in China and the USA; deindustrialised regions vs global cities.",
         "Environmental and cultural inequalities.",
         "Judgement: globalisation has narrowed some gaps but widened others.",
     ]),
-    P("glob-consequences", "Evaluate the success of attempts to manage the consequences of globalisation (20)", [
+    P("glob-consequences", "Assess the success of attempts to manage the consequences of globalisation (12)", [
         "Fairtrade and ethical consumption: benefits for producers, limited scale.",
         "Localism and transition towns: community benefits, small impact on global flows.",
         "Protectionism and migration controls: protect some jobs but raise prices and tensions.",
@@ -131,7 +131,7 @@ NOTES = [
         "Smart power combines them.",
         "Judgement: hard power maintains status but soft power sustains legitimacy.",
     ]),
-    P("super-impacts", "Evaluate the influence of superpowers on the global economy (20)", [
+    P("super-impacts", "Assess the influence of superpowers on the global economy (12)", [
         "Control of IGOs and global finance.",
         "TNCs and trade networks.",
         "Emerging powers' growing influence (Belt and Road, AIIB).",
@@ -180,11 +180,11 @@ NOTES = [
         "Counter: states choose to join and can leave (Brexit).",
         "Judgement.",
     ]),
-    P("synoptic", "How to plan the 24-mark decision question", [
-        "Read all options and the resource booklet; note players, attitudes and uncertainties for each.",
-        "Choose one option and state it clearly in the first paragraph.",
-        "Justify with resource evidence (cite figures) and your own knowledge.",
-        "Explain why the other options are weaker.",
+    P("synoptic", "How to plan the 24-mark question", [
+        "Read the view and the whole resource booklet; note players, attitudes and uncertainties for each side.",
+        "State your line of argument clearly in the first paragraph.",
+        "Support it with resource evidence (cite figures) and your own knowledge from across the course.",
+        "Weigh the evidence against the view and say why it is weaker or stronger.",
         "Discuss future uncertainties and sustainability.",
     ]),
     P("skills", "How to answer fieldwork method questions (6–8)", [
